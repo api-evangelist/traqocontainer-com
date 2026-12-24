@@ -64,13 +64,127 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Traqo Ocean is a company surfaced via the API Evangelist harvest backlog (source: new-submission) and added to the network as a stub for full-pipeline profiling.
+Traqo Ocean tracks ocean shipments by container number or bill of lading number across major shipping lines, detecting the carrier from the number and reporting milestones, vessel, ETA and arrival, with email alerts on changes. It offers a web app with bulk upload and a REST API with webhooks, plus endpoints compatible with SeaRates, ShipsGo, project44 and Vizion integrations. Traqo Ocean is operated by Traqo, Inc., the company behind the Traqo.ai transportation management platform.
 
-**Areas:** Company
+**Areas:** Company · Container Tracking · Ocean Freight · Logistics · Shipping · Bill of Lading · Supply Chain Visibility · Webhooks
 
 ## Traqo Ocean on APIs.io
 
 Everything profiled for Traqo Ocean is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/traqocontainer-com/](https://apis.io/providers/traqocontainer-com/)** — or go straight to one of the APIs or properties below.
+
+### APIs (17)
+
+- [Traqo Ocean Account API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-account-api/) — Your plan, quota and billing cycle
+- [Traqo Ocean Carriers API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-carriers-api/) — The Carriers API from Traqo Ocean, for carriers.
+- [Traqo Ocean Container API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-container-api/) — The Container API from Traqo Ocean, for container.
+- [Traqo Ocean Disruptions API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-disruptions-api/) — Port and trade disruptions — strikes, closures, canal delays, weather, surcharges
+- [Traqo Ocean History API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-history-api/) — The History API from Traqo Ocean, for history.
+- [Traqo Ocean Info API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-info-api/) — The Info API from Traqo Ocean, for info.
+- [Traqo Ocean Oauth2 API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-oauth2-api/) — The Oauth2 API from Traqo Ocean, for oauth2.
+- [Traqo Ocean Ocean API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-ocean-api/) — The Ocean API from Traqo Ocean, for ocean.
+- [Traqo Ocean Ports API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-ports-api/) — Port congestion analytics
+- [Traqo Ocean References API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-references-api/) — The References API from Traqo Ocean, for references.
+- [Traqo Ocean Route API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-route-api/) — The Route API from Traqo Ocean, for route.
+- [Traqo Ocean Sharing API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-sharing-api/) — Public, revocable tracking links for your customers
+- [Traqo Ocean Shipments API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-shipments-api/) — The Shipments API from Traqo Ocean, for shipments.
+- [Traqo Ocean Vessels API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-vessels-api/) — Vessel position lookup
+- [Traqo Ocean Voyages API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-voyages-api/) — Sailing schedules
+- [Traqo Ocean Reference API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-reference-api/) — Supported carriers
+- [Traqo Ocean Tracking API](https://apis.io/apis/traqocontainer-com/traqocontainer-com-tracking-api/) — Track containers, bills of lading and air waybills
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Traqocontainer Com Webhooks](https://apis.io/asyncapis/traqocontainer-com/traqocontainer-com-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Traqo Ocean Agentic Access](https://apis.io/agentic-access/traqocontainer-com/traqocontainer-com-agentic-access/)
+
+#### JSON Schema (29)
+
+The data models the API reads and writes.
+
+- [Carrier](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-carrier/)
+- [CarrierCandidate](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-carrier-candidate/)
+- [ContainerRow](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-container-row/)
+- [Created](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-created/)
+- [DescribeShipmentResponse](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-describe-shipment-response/)
+- [Disruption](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-disruption/)
+- [EventRow](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-event-row/)
+- [HistoryByIdSuccessOK](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-history-by-id-success-ok/)
+- [HistorySuccessOK](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-history-success-ok/)
+- [Message](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-message/)
+- [Meta](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-meta/)
+- [Metadata](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-metadata/)
+- [OAuth2Token](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-oauth2-token/)
+- [OceanCarrier](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-ocean-carrier/)
+- [OceanShipment](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-ocean-shipment/)
+- [OceanShipmentListItem](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-ocean-shipment-list-item/)
+- [OceanShipmentShort](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-ocean-shipment-short/)
+- [PortDwell](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-port-dwell/)
+- [Reference](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-reference/)
+- [RouteWithAisSuccessOK](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-route-with-ais-success-ok/)
+- [ShipmentEventHistory](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-shipment-event-history/)
+- [ShipmentPositionHistory](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-shipment-position-history/)
+- [TerminalRecord](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-terminal-record/)
+- [TrackedShipment](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-tracked-shipment/)
+- [TrackedShipmentHistory](https://apis.io/schemas/traqocontainer-com/traqocontainer-com-tracked-shipment-history/)
+- …and 4 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Traqocontainer Com Context](https://apis.io/jsonld/traqocontainer-com/traqocontainer-com-context/)
+
+#### Overlays (5)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Traqo Ocean Project44 Overlay](https://apis.io/overlays/traqocontainer-com/traqocontainer-com-project44-overlay/)
+- [Traqo Ocean Searates Overlay](https://apis.io/overlays/traqocontainer-com/traqocontainer-com-searates-overlay/)
+- [Traqo Ocean Shipsgo Overlay](https://apis.io/overlays/traqocontainer-com/traqocontainer-com-shipsgo-overlay/)
+- [Traqo Ocean V1 Overlay](https://apis.io/overlays/traqocontainer-com/traqocontainer-com-v1-overlay/)
+- [Traqo Ocean Vizion Overlay](https://apis.io/overlays/traqocontainer-com/traqocontainer-com-vizion-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Traqo Ocean API Rules](https://apis.io/rules/traqocontainer-com/traqocontainer-com-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Traqo Ocean Authentication](https://apis.io/security/traqocontainer-com/traqocontainer-com-authentication/)
+- [Traqo Ocean Domain Security](https://apis.io/security/traqocontainer-com/traqocontainer-com-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Traqo Ocean Scopes](https://apis.io/scopes/traqocontainer-com/traqocontainer-com-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Traqo Ocean Plans Pricing](https://apis.io/plans/traqocontainer-com/traqocontainer-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Traqo Ocean Rate Limits](https://apis.io/rate-limits/traqocontainer-com/traqocontainer-com-rate-limits/)
 
 ## Where to find this API
 
@@ -78,10 +192,63 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://traqocontainer.com)
 - [Documentation](https://traqocontainer.com/developer)
+- [Getting started](https://traqocontainer.com/container-tracking-api)
+- [API reference](https://traqocontainer.com/developer/reference/list-carriers)
+- [Pricing](https://traqocontainer.com/pricing)
+- [Support](https://traqocontainer.com/support)
+- [Changelog](https://traqocontainer.com/changelog)
+- [Blog](https://traqocontainer.com/blogs)
+- [Terms of service](https://sites.google.com/view/traqotermsandconditions)
+- [Privacy policy](https://sites.google.com/view/traqo-privacy-policy/)
+- [Status](https://traqocontainer.com/status)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/traqocontainer-com/](https://apis.io/providers/traqocontainer-com/).
+**Kin Score 72.3** — exemplar · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 76.7 |
+| Contract quality | 69.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 68.6 |
+| Developer ergonomics | 75.5 |
+| Access clarity | 59.1 |
+
+**Agent readiness 63.5** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | verified |
+| Event Surface Described | verified |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/traqocontainer-com/](https://apis.io/providers/traqocontainer-com/).
 
 ## How this profile is made
 
